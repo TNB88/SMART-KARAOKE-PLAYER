@@ -4,14 +4,15 @@ Kho phát hành và kiểm tra cập nhật tự động qua GitHub cho **Smart 
 
 ## Bản hiện hành
 
-- ersion_code: 418
+- ersion_code: 419
 - ersion_name: 3.56
 - File APK: SmartKaraokePlayerPRO_v3.56.apk
 - SHA-256: $sha
 
-## Tính năng mới nổi bật (v418)
+## Tính năng mới nổi bật (v419)
 
 1. **Web Remote tích hợp sẵn & nút MÃ QR trên TV (http://<IP_BOX>:8765)**:
+   - Sửa chuẩn thao tác **Qua bài** (H()), **Hát lại** (d0()), **Phát/Dừng** (U()) và tự phát hàng chờ khi chọn 2–4+ bài liên tiếp, khắc phục triệt để lỗi bấm qua bài bị dừng về màn hình chờ.
    - Căn gọn 3 nút **MÃ QR | ĐỔI BÀI | KARA: BẬT** sát bên trái cụm phím 1..Z, giữ rộng khung chữ tìm kiếm TV bên trái không bị che ký tự.
    - Quét mã QR trên màn hình TV bằng Camera hoặc mở trực tiếp Chrome / Safari trên điện thoại (tương thích mọi máy kể cả Android 17 & iPhone, không cần cài thêm app ngoài).
    - Hỗ trợ tìm bài hát **YouTube Online** (Karaoke & MV/Nhạc gốc), tìm **Kho 35K bài Cloud**, **Gợi ý bài mới ngẫu nhiên**, xem & sửa danh sách đang chờ (+ Chọn, ⬆ Ưu tiên, ✕ Xoá), và điều khiển phát/dừng/qua bài/hát lại/tách lời/âm lượng.
