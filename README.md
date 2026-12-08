@@ -1,29 +1,27 @@
 # SMART-KARAOKE-PLAYER
 
-Kho phát hành và kiểm tra cập nhật tự động qua GitHub cho **Smart Karaoke Player PRO** (`com.smartkaraoke.playerpro`).
+Kho phát hành và kiểm tra cập nhật tự động qua GitHub cho **Smart Karaoke Player PRO** (com.smartkaraoke.playerpro).
 
 ## Bản hiện hành
 
-- `version_code`: `416`
-- `version_name`: `3.56`
-- File APK: `SmartKaraokePlayerPRO_v3.56.apk`
-- SHA-256: `694fa86698296998c0404f811470029f89a7c93ec99a28ab2e73de441fc23e7e`
+- ersion_code: 417
+- ersion_name: 3.56
+- File APK: SmartKaraokePlayerPRO_v3.56.apk
+- SHA-256: $sha
 
-## Cơ chế hoạt động trong APK
+## Tính năng mới nổi bật (v417)
+
+1. **Web Remote tích hợp sẵn & nút MÃ QR trên TV (http://<IP_BOX>:8765)**:
+   - Quét mã QR trên màn hình TV bằng Camera hoặc mở trực tiếp Chrome / Safari trên điện thoại (tương thích mọi máy kể cả Android 17 & iPhone, không cần cài thêm app ngoài).
+   - Hỗ trợ tìm bài hát **YouTube Online** (Karaoke & MV/Nhạc gốc), tìm **Kho 35K bài Cloud**, **Gợi ý bài mới ngẫu nhiên**, xem & sửa danh sách đang chờ (+ Chọn, ⬆ Ưu tiên, ✕ Xoá), và điều khiển phát/dừng/qua bài/hát lại/tách lời/âm lượng.
+   - Giữ nguyên 100% các cổng điều khiển truyền thống (UDP 1122, TCP 6789, HTTP 6768/6879) cho các thiết bị dùng app điều khiển cũ.
+2. **Tìm kiếm thông minh trên TV (TvCloudSearch + ĐỔI BÀI + KARA: BẬT/TẮT)**, chuyển chất lượng **4K / 1080p**, tương thích **Dune RTD** và dữ liệu Cloud sẵn có.
+
+## Cơ chế tự động cập nhật trong APK
 
 1. **Tự động kiểm tra khi mở app**:
-   - App đọc `https://raw.githubusercontent.com/TNB88/SMART-KARAOKE-PLAYER/main/update.json` (và dự phòng `version.txt` / `version_rtd.txt`).
-   - Khi `version_code` trên GitHub **lớn hơn** `versionCode` đang cài trên máy, app tự hiện hộp thoại thông báo có bản mới.
+   - App đọc https://raw.githubusercontent.com/TNB88/SMART-KARAOKE-PLAYER/main/update.json (và dự phòng ersion.txt / ersion_rtd.txt).
+   - Khi ersion_code trên GitHub **lớn hơn** ersionCode đang cài trên máy, app tự hiện hộp thoại thông báo có bản mới.
    - Bấm **CẬP NHẬT NGAY**, app tự tải file APK trực tiếp ngay bên trong ứng dụng, kiểm tra SHA-256 và mở trình cài đặt Android.
 2. **Kiểm tra thủ công trong Cài đặt**:
-   - Mục **Cập nhật phần mềm** trong Cài đặt cũng đọc `version.txt` / `version_rtd.txt` từ chính repository này.
-
-## Cách phát hành bản cập nhật mới sau này
-
-1. Build & ký file APK mới bằng đúng keystore `fix-key.jks` (alias `fixkey`) để cài đè giữ nguyên dữ liệu/kích hoạt.
-2. Copy file APK mới vào thư mục repository này (ví dụ `SmartKaraokePlayerPRO_v3.57.apk`). **Không dùng Git LFS** cho file `.apk`.
-3. Tăng `version_code` lên số lớn hơn bản cũ (ví dụ `417`) trong cả 3 file:
-   - `update.json` (sửa `version_code`, `version_name`, `title`, `message`, `apk_url`, `sha256`).
-   - `version.txt` và `version_rtd.txt` theo định dạng `versionCode;versionName;apkUrl`.
-4. Commit và `git push origin main`.
-5. Kiểm tra link raw trả HTTP `200 OK` trước khi thông báo người dùng.
+   - Mục **Cập nhật phần mềm** trong Cài đặt cũng đọc ersion.txt / ersion_rtd.txt từ chính repository này.
