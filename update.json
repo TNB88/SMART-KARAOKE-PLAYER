@@ -1,12 +1,12 @@
 {
   "enabled": true,
-  "version_code": 417,
+  "version_code": 418,
   "version_name": "3.56",
   "title": "Smart Karaoke Player PRO đã có bản mới",
-  "message": "Tích hợp Web Remote & nút MÃ QR trên TV: quét QR tìm bài YouTube Online, gợi ý bài mới & điều khiển trực tiếp trên mọi điện thoại (Android 17, iPhone) không cần cài App.",
+  "message": "Tích hợp Web Remote & nút MÃ QR trên TV (căn gọn sát phím 1..Z, không che chữ tìm kiếm): quét QR tìm bài YouTube Online, gợi ý bài mới & điều khiển trên mọi điện thoại (Android 17, iPhone) không cần cài App.",
   "button_text": "CẬP NHẬT NGAY",
   "close_text": "ĐỂ SAU",
   "apk_url": "https://raw.githubusercontent.com/TNB88/SMART-KARAOKE-PLAYER/main/SmartKaraokePlayerPRO_v3.56.apk",
-  "sha256": "135bd4373a8989061728a886309e34963727d68f97894d9f657cc43e504d4ba8",
+  "sha256": "01718885793493dfae60e46eab6470023aae72cfa89c9254e661bbf1078b3e57",
   "required": false
 }
